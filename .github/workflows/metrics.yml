@@ -24,8 +24,9 @@ jobs:
           template: terminal
           base: header, activity, community
           config_timezone: Indian/Antananarivo
+          config_animations: no
           plugin_isocalendar: yes
-          plugin_isocalendar_duration: full-year
+          plugin_isocalendar_duration: half-year
           output_action: commit
           committer_branch: main
           committer_message: "chore: update TUI metrics [Skip GitHub Action]"
@@ -76,6 +77,27 @@ jobs:
             }
             .isocalendar svg {
               filter: none !important;
+            }
+            .stdin, .stdout, footer {
+              width: auto !important;
+              max-height: none !important;
+              overflow: visible !important;
+              animation: none !important;
+            }
+            path[fill="#ebedf0"] {
+              fill: #161b22 !important;
+            }
+            path[fill="#9be9a8"] {
+              fill: #164e63 !important;
+            }
+            path[fill="#40c463"] {
+              fill: #0e7490 !important;
+            }
+            path[fill="#30a14e"] {
+              fill: #56d4dd !important;
+            }
+            path[fill="#216e39"] {
+              fill: #d2a8ff !important;
             }
             :root {
               --color-calendar-graph-day-bg: #161b22 !important;
