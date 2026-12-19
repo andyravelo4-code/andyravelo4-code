@@ -1,5 +1,22 @@
 <a name="top"></a>
 
+<div align="center">
+  <img src="assets/header.svg" width="100%" alt="Header TUI — andy@portfolio:~/portfolio$ ./andy --tui — Fullstack Developer · Web / Mobile / Logiciel · Indie Game Dev" />
+  <br /><br />
+  <img src="https://img.shields.io/badge/STATUS-ONLINE-34d399?style=flat-square&labelColor=0b1220" alt="STATUS ONLINE" /> <img src="https://img.shields.io/badge/ROLE-Fullstack_Developer-38bdf8?style=flat-square&labelColor=0b1220" alt="ROLE Fullstack Developer" /> <img src="https://img.shields.io/badge/FOCUS-Indie_Game_Dev-a78bfa?style=flat-square&labelColor=0b1220" alt="FOCUS Indie Game Dev" /> <img src="https://img.shields.io/badge/BASED-Antananarivo%2C_Madagascar-fbbf24?style=flat-square&labelColor=0b1220" alt="BASED Antananarivo, Madagascar" /> <img src="https://img.shields.io/badge/AWARD-1re_place_Creative_Week-f472b6?style=flat-square&labelColor=0b1220" alt="AWARD 1re place Creative Week" />
+</div>
+
+<p align="center">
+  <samp>
+    <a href="#about">[01] ABOUT</a> &nbsp;·&nbsp;
+    <a href="#stack">[02] STACK</a> &nbsp;·&nbsp;
+    <a href="#projects">[03] PROJECTS</a> &nbsp;·&nbsp;
+    <a href="#console">[04] CONSOLE</a> &nbsp;·&nbsp;
+    <a href="#stats">[05] STATS</a> &nbsp;·&nbsp;
+    <a href="#contact">[06] CONTACT</a>
+  </samp>
+</p>
+
 ```ansi
 [36m╭─ [0m[1;96mANDY.OS[0m[90m / [0m[1;95mPORTFOLIO TUI[0m[36m [0m[36m──────────────────────────────────────────────[0m[36m [0m[92m● ONLINE[0m[90m · [0m[93mv2026.1[0m[90m · FR[0m[36m ─╮[0m
 [36m│[0m                                                                                                  [36m│[0m
@@ -15,17 +32,6 @@
 [36m│[0m                                                                                                  [36m│[0m
 [36m╰─ [0m[90m~/portfolio[0m[90m · [0mAntananarivo, Madagascar[90m · [0m[90mandyravelo4@gmail.com[0m[36m [0m[36m─────────────────────────────────╯[0m
 ```
-
-<p align="center">
-  <samp>
-    <a href="#about">[01] ABOUT</a> &nbsp;·&nbsp;
-    <a href="#stack">[02] STACK</a> &nbsp;·&nbsp;
-    <a href="#projects">[03] PROJECTS</a> &nbsp;·&nbsp;
-    <a href="#console">[04] CONSOLE</a> &nbsp;·&nbsp;
-    <a href="#stats">[05] STATS</a> &nbsp;·&nbsp;
-    <a href="#contact">[06] CONTACT</a>
-  </samp>
-</p>
 
 <p align="center"><samp>[+] clique sur les panneaux <code>[01]</code> -&gt; <code>[06]</code> pour les déplier · les commandes sont cliquables</samp></p>
 
@@ -169,7 +175,7 @@
   <samp><b>[T.Engine]</b></samp> <img src="https://img.shields.io/github/stars/andyravelo4-code/T.Engine?label=STARS&style=flat-square&labelColor=0b1220&color=38bdf8" alt="STARS · andyravelo4-code/T.Engine" /> <img src="https://img.shields.io/github/commit-activity/y/andyravelo4-code/T.Engine?label=COMMITS&style=flat-square&labelColor=0b1220&color=38bdf8" alt="COMMITS · andyravelo4-code/T.Engine" /> <img src="https://img.shields.io/github/last-commit/andyravelo4-code/T.Engine?label=LAST&style=flat-square&labelColor=0b1220&color=38bdf8" alt="LAST · andyravelo4-code/T.Engine" /> <img src="https://img.shields.io/github/languages/top/andyravelo4-code/T.Engine?label=LANG&style=flat-square&labelColor=0b1220&color=38bdf8" alt="LANG · andyravelo4-code/T.Engine" /><br />
   <samp><b>[T.Engine.c]</b></samp> <img src="https://img.shields.io/github/stars/andyravelo4-code/T.Engine.c?label=STARS&style=flat-square&labelColor=0b1220&color=a78bfa" alt="STARS · andyravelo4-code/T.Engine.c" /> <img src="https://img.shields.io/github/commit-activity/y/andyravelo4-code/T.Engine.c?label=COMMITS&style=flat-square&labelColor=0b1220&color=a78bfa" alt="COMMITS · andyravelo4-code/T.Engine.c" /> <img src="https://img.shields.io/github/last-commit/andyravelo4-code/T.Engine.c?label=LAST&style=flat-square&labelColor=0b1220&color=a78bfa" alt="LAST · andyravelo4-code/T.Engine.c" /> <img src="https://img.shields.io/github/repo-size/andyravelo4-code/T.Engine.c?label=SIZE&style=flat-square&labelColor=0b1220&color=a78bfa" alt="SIZE · andyravelo4-code/T.Engine.c" /><br />
   <samp><b>[PharmaGest]</b></samp> <img src="https://img.shields.io/github/stars/andyravelo4-code/gestion_pharmacie?label=STARS&style=flat-square&labelColor=0b1220&color=34d399" alt="STARS · andyravelo4-code/gestion_pharmacie" /> <img src="https://img.shields.io/github/commit-activity/y/andyravelo4-code/gestion_pharmacie?label=COMMITS&style=flat-square&labelColor=0b1220&color=34d399" alt="COMMITS · andyravelo4-code/gestion_pharmacie" /> <img src="https://img.shields.io/github/last-commit/andyravelo4-code/gestion_pharmacie?label=LAST&style=flat-square&labelColor=0b1220&color=34d399" alt="LAST · andyravelo4-code/gestion_pharmacie" /> <img src="https://img.shields.io/github/languages/top/andyravelo4-code/gestion_pharmacie?label=LANG&style=flat-square&labelColor=0b1220&color=34d399" alt="LANG · andyravelo4-code/gestion_pharmacie" /><br />
-  <samp><b>[portfolio]</b></samp> <img src="https://img.shields.io/github/stars/andyravelo4-code/portfolio?label=STARS&style=flat-square&labelColor=0b1220&color=60a5fa" alt="STARS · andyravelo4-code/portfolio" /> <img src="https://img.shields.io/github/commit-activity/y/andyravelo4-code/portfolio?label=COMMITS&style=flat-square&labelColor=0b1220&color=60a5fa" alt="COMMITS · andyravelo4-code/portfolio" /> <img src="https://img.shields.io/github/last-commit/andyravelo4-code/portfolio?label=LAST&style=flat-square&labelColor=0b1220&color=60a5fa" alt="LAST · andyravelo4-code/portfolio" /> <img src="https://img.shields.io/github/languages/top/andyravelo4-code/portfolio?label=LANG&style=flat-square&labelColor=0b1220&color=60a5fa" alt="LANG · andyravelo4-code/portfolio" />
+  <samp><b>[portfolio]</b></samp> <img src="https://img.shields.io/github/stars/andyravelo4-code/portfolio?label=STARS&style=flat-square&labelColor=0b1220&color=60a5fa" alt="STARS · andyravelo4-code/portfolio" /> <img src="https://img.shields.io/github/commit-activity/y/andyravelo4-code/portfolio?label=COMMITS&style=flat-square&labelColor=0b1220&color=60a5fa" alt="COMMITS · andyravelo4-code/portfolio" /> <img src="https://img.shields.io/github/last-commit/andyravelo4-code/portfolio?label=LAST&style=flat-square&labelColor=0b1220&color=60a5fa" alt="LAST · andyravelo4-code/portfolio" /> <img src="https://img.shields.io/github/languages/top/andyravelo4-code/portfolio?label=LANG&style=flat-square&labelColor=0b1220&color=60a5fa" alt="LANG · andyravelo4-code/portfolio" /><br />
   <samp><b>[Mikea]</b></samp> <img src="https://img.shields.io/badge/PRIV%C3%89-acc%C3%A8s_sur_demande-8b5cf6?style=flat-square&labelColor=0b1220" alt="PRIVÉ accès sur demande" /> <img src="https://img.shields.io/badge/1re_place-Creative_Week-fbbf24?style=flat-square&labelColor=0b1220" alt="1re place Creative Week" /></p>
 
 <p><samp>$ open <a href="https://github.com/andyravelo4-code?tab=repositories">github.com/andyravelo4-code?tab=repositories</a></samp></p>
