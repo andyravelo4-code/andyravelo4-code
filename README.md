@@ -513,7 +513,7 @@
 </p>
 
 <p align="center">
-  <img src="metrics.svg" width="100%" alt="Métriques GitHub TUI d'Andy Lucas — activité récente, dépôts, langages et calendrier de commits" />
+  <img src="metrics.svg" width="100%" alt="Métriques GitHub TUI d'Andy Lucas — activité récente, contributions et calendrier de commits" />
 </p>
 
 <p align="center">
