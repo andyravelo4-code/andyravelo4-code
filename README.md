@@ -60,7 +60,7 @@
 </details>
 
 <a name="stack"></a>
-<details>
+<details open>
 <summary><samp>[02] STACK</samp> — <code>$ tree -L 2 stack/</code></summary>
 
 ```ansi
@@ -82,6 +82,65 @@
 [36m│[0m                                                                                                  [36m│[0m
 [36m╰──────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
 ```
+
+<p align="center">
+  <samp><b>[FRONTEND WEB]</b> $ ls stack/frontend/</samp><br />
+    <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&labelColor=0b1220&logo=typescript&logoColor=white" alt="TypeScript" />
+    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&labelColor=0b1220&logo=javascript&logoColor=black" alt="JavaScript" />
+    <img src="https://img.shields.io/badge/React_18-20232A?style=flat-square&labelColor=0b1220&logo=react&logoColor=61DAFB" alt="React 18" />
+    <img src="https://img.shields.io/badge/Angular_22-DD0031?style=flat-square&labelColor=0b1220&logo=angular&logoColor=white" alt="Angular 22" />
+    <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&labelColor=0b1220&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+    <img src="https://img.shields.io/badge/SCSS-CC6699?style=flat-square&labelColor=0b1220&logo=sass&logoColor=white" alt="SCSS" />
+    <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&labelColor=0b1220&logo=pwa&logoColor=white" alt="PWA" />
+    <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&labelColor=0b1220&logo=html5&logoColor=white" alt="HTML5" />
+    <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&labelColor=0b1220&logo=css3&logoColor=white" alt="CSS3" />
+</p>
+
+<p align="center">
+  <samp><b>[MOBILE]</b> $ ls stack/mobile/</samp><br />
+    <img src="https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&labelColor=0b1220&logo=openjdk&logoColor=white" alt="Java 21" />
+    <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&labelColor=0b1220&logo=androidstudio&logoColor=white" alt="Android Studio" />
+    <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&labelColor=0b1220&logo=react&logoColor=61DAFB" alt="React Native" />
+    <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&labelColor=0b1220&logo=expo&logoColor=white" alt="Expo" />
+</p>
+
+<p align="center">
+  <samp><b>[BACKEND & IA]</b> $ ls stack/backend/</samp><br />
+    <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&labelColor=0b1220&logo=python&logoColor=white" alt="Python" />
+    <img src="https://img.shields.io/badge/FastAPI-005571?style=flat-square&labelColor=0b1220&logo=fastapi&logoColor=white" alt="FastAPI" />
+    <img src="https://img.shields.io/badge/Django_5.2-092E20?style=flat-square&labelColor=0b1220&logo=django&logoColor=white" alt="Django 5.2" />
+    <img src="https://img.shields.io/badge/Spring_Boot_3.4-6DB33F?style=flat-square&labelColor=0b1220&logo=springboot&logoColor=white" alt="Spring Boot 3.4" />
+    <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&labelColor=0b1220&logo=nodedotjs&logoColor=white" alt="Node.js" />
+    <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&labelColor=0b1220&logo=php&logoColor=white" alt="PHP" />
+    <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&labelColor=0b1220&logo=laravel&logoColor=white" alt="Laravel" />
+    <img src="https://img.shields.io/badge/API_REST-005571?style=flat-square&labelColor=0b1220&logo=swagger&logoColor=white" alt="API REST" />
+    <img src="https://img.shields.io/badge/Agents_IA_(MCP)-8B5CF6?style=flat-square&labelColor=0b1220&logo=anthropic&logoColor=white" alt="Agents IA (MCP)" />
+</p>
+
+<p align="center">
+  <samp><b>[DATA & DEVOPS]</b> $ ls stack/data/</samp><br />
+    <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&labelColor=0b1220&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+    <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&labelColor=0b1220&logo=mysql&logoColor=white" alt="MySQL" />
+    <img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&labelColor=0b1220&logo=mariadb&logoColor=white" alt="MariaDB" />
+    <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&labelColor=0b1220&logo=sqlite&logoColor=white" alt="SQLite" />
+    <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&labelColor=0b1220&logo=supabase&logoColor=white" alt="Supabase" />
+    <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&labelColor=0b1220&logo=docker&logoColor=white" alt="Docker" />
+    <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&labelColor=0b1220&logo=git&logoColor=white" alt="Git" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&labelColor=0b1220&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&labelColor=0b1220&logo=linux&logoColor=black" alt="Linux" />
+    <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&labelColor=0b1220&logo=vercel&logoColor=white" alt="Vercel" />
+</p>
+
+<p align="center">
+  <samp><b>[IOT · SYSTÈMES · QUALITÉ]</b> $ ls stack/system/</samp><br />
+    <img src="https://img.shields.io/badge/MicroPython-2B2728?style=flat-square&labelColor=0b1220&logo=micropython&logoColor=white" alt="MicroPython" />
+    <img src="https://img.shields.io/badge/ESP32_%2F_ESP8266-000000?style=flat-square&labelColor=0b1220&logo=espressif&logoColor=white" alt="ESP32 / ESP8266" />
+    <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&labelColor=0b1220&logo=gnubash&logoColor=white" alt="Bash" />
+    <img src="https://img.shields.io/badge/Python_Sockets-3776AB?style=flat-square&labelColor=0b1220&logo=python&logoColor=white" alt="Python Sockets" />
+    <img src="https://img.shields.io/badge/C_%2F_POSIX-00599C?style=flat-square&labelColor=0b1220&logo=c&logoColor=white" alt="C / POSIX" />
+    <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&labelColor=0b1220&logo=pytest&logoColor=white" alt="pytest" />
+    <img src="https://img.shields.io/badge/Merise_%2F_UML-0EA5E9?style=flat-square&labelColor=0b1220&logo=diagramsdotnet&logoColor=white" alt="Merise / UML" />
+</p>
 
 </details>
 
@@ -105,6 +164,14 @@
 [36m╰──────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
 ```
 
+<p align="center">
+  <samp><b>[GITHUB ACTIVITY]</b> $ gh activity --public</samp><br />
+  <samp><b>[T.Engine]</b></samp> <img src="https://img.shields.io/github/stars/andyravelo4-code/T.Engine?label=STARS&style=flat-square&labelColor=0b1220&color=38bdf8" alt="STARS · andyravelo4-code/T.Engine" /> <img src="https://img.shields.io/github/commit-activity/y/andyravelo4-code/T.Engine?label=COMMITS&style=flat-square&labelColor=0b1220&color=38bdf8" alt="COMMITS · andyravelo4-code/T.Engine" /> <img src="https://img.shields.io/github/last-commit/andyravelo4-code/T.Engine?label=LAST&style=flat-square&labelColor=0b1220&color=38bdf8" alt="LAST · andyravelo4-code/T.Engine" /> <img src="https://img.shields.io/github/languages/top/andyravelo4-code/T.Engine?label=LANG&style=flat-square&labelColor=0b1220&color=38bdf8" alt="LANG · andyravelo4-code/T.Engine" /><br />
+  <samp><b>[T.Engine.c]</b></samp> <img src="https://img.shields.io/github/stars/andyravelo4-code/T.Engine.c?label=STARS&style=flat-square&labelColor=0b1220&color=a78bfa" alt="STARS · andyravelo4-code/T.Engine.c" /> <img src="https://img.shields.io/github/commit-activity/y/andyravelo4-code/T.Engine.c?label=COMMITS&style=flat-square&labelColor=0b1220&color=a78bfa" alt="COMMITS · andyravelo4-code/T.Engine.c" /> <img src="https://img.shields.io/github/last-commit/andyravelo4-code/T.Engine.c?label=LAST&style=flat-square&labelColor=0b1220&color=a78bfa" alt="LAST · andyravelo4-code/T.Engine.c" /> <img src="https://img.shields.io/github/repo-size/andyravelo4-code/T.Engine.c?label=SIZE&style=flat-square&labelColor=0b1220&color=a78bfa" alt="SIZE · andyravelo4-code/T.Engine.c" /><br />
+  <samp><b>[PharmaGest]</b></samp> <img src="https://img.shields.io/github/stars/andyravelo4-code/gestion_pharmacie?label=STARS&style=flat-square&labelColor=0b1220&color=34d399" alt="STARS · andyravelo4-code/gestion_pharmacie" /> <img src="https://img.shields.io/github/commit-activity/y/andyravelo4-code/gestion_pharmacie?label=COMMITS&style=flat-square&labelColor=0b1220&color=34d399" alt="COMMITS · andyravelo4-code/gestion_pharmacie" /> <img src="https://img.shields.io/github/last-commit/andyravelo4-code/gestion_pharmacie?label=LAST&style=flat-square&labelColor=0b1220&color=34d399" alt="LAST · andyravelo4-code/gestion_pharmacie" /> <img src="https://img.shields.io/github/languages/top/andyravelo4-code/gestion_pharmacie?label=LANG&style=flat-square&labelColor=0b1220&color=34d399" alt="LANG · andyravelo4-code/gestion_pharmacie" /><br />
+  <samp><b>[portfolio]</b></samp> <img src="https://img.shields.io/github/stars/andyravelo4-code/portfolio?label=STARS&style=flat-square&labelColor=0b1220&color=60a5fa" alt="STARS · andyravelo4-code/portfolio" /> <img src="https://img.shields.io/github/commit-activity/y/andyravelo4-code/portfolio?label=COMMITS&style=flat-square&labelColor=0b1220&color=60a5fa" alt="COMMITS · andyravelo4-code/portfolio" /> <img src="https://img.shields.io/github/last-commit/andyravelo4-code/portfolio?label=LAST&style=flat-square&labelColor=0b1220&color=60a5fa" alt="LAST · andyravelo4-code/portfolio" /> <img src="https://img.shields.io/github/languages/top/andyravelo4-code/portfolio?label=LANG&style=flat-square&labelColor=0b1220&color=60a5fa" alt="LANG · andyravelo4-code/portfolio" />
+  <samp><b>[Mikea]</b></samp> <img src="https://img.shields.io/badge/PRIV%C3%89-acc%C3%A8s_sur_demande-8b5cf6?style=flat-square&labelColor=0b1220" alt="PRIVÉ accès sur demande" /> <img src="https://img.shields.io/badge/1re_place-Creative_Week-fbbf24?style=flat-square&labelColor=0b1220" alt="1re place Creative Week" /></p>
+
 <p><samp>$ open <a href="https://github.com/andyravelo4-code?tab=repositories">github.com/andyravelo4-code?tab=repositories</a></samp></p>
 
 <details>
@@ -123,6 +190,12 @@
 [36m│[0m                                                                                                  [36m│[0m
 [36m╰──────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
 ```
+
+<p align="center">
+  <img src="https://img.shields.io/badge/PRIV%C3%89-acc%C3%A8s_sur_demande-8b5cf6?style=flat-square&labelColor=0b1220" alt="PRIVÉ accès sur demande" />
+  <img src="https://img.shields.io/badge/1re_place-Creative_Week-fbbf24?style=flat-square&labelColor=0b1220" alt="1re place Creative Week" />
+  <img src="https://img.shields.io/badge/T.Engine-OpenGL_%C2%B7_Python-38bdf8?style=flat-square&labelColor=0b1220" alt="T.Engine OpenGL · Python" />
+</p>
 
 <p><samp>$ open <a href="mailto:andyravelo4@gmail.com?subject=Acc%C3%A8s%20au%20d%C3%A9p%C3%B4t%20priv%C3%A9%20%E2%80%94%20Mikea">Demander l'accès au dépôt privé Mikea →</a></samp></p>
 
@@ -146,6 +219,18 @@
 [36m╰──────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
 ```
 
+<p align="center">
+  <img src="https://img.shields.io/github/stars/andyravelo4-code/T.Engine?label=STARS&style=flat-square&labelColor=0b1220&color=38bdf8" alt="STARS · andyravelo4-code/T.Engine" />
+  <img src="https://img.shields.io/github/forks/andyravelo4-code/T.Engine?label=FORKS&style=flat-square&labelColor=0b1220&color=38bdf8" alt="FORKS · andyravelo4-code/T.Engine" />
+  <img src="https://img.shields.io/github/issues/andyravelo4-code/T.Engine?label=ISSUES&style=flat-square&labelColor=0b1220&color=38bdf8" alt="ISSUES · andyravelo4-code/T.Engine" />
+  <img src="https://img.shields.io/github/last-commit/andyravelo4-code/T.Engine?label=LAST%20COMMIT&style=flat-square&labelColor=0b1220&color=38bdf8" alt="LAST COMMIT · andyravelo4-code/T.Engine" />
+  <img src="https://img.shields.io/github/commit-activity/y/andyravelo4-code/T.Engine?label=COMMITS&style=flat-square&labelColor=0b1220&color=38bdf8" alt="COMMITS · andyravelo4-code/T.Engine" />
+  <img src="https://img.shields.io/github/languages/top/andyravelo4-code/T.Engine?label=LANG&style=flat-square&labelColor=0b1220&color=38bdf8" alt="LANG · andyravelo4-code/T.Engine" />
+  <img src="https://img.shields.io/github/license/andyravelo4-code/T.Engine?label=LICENSE&style=flat-square&labelColor=0b1220&color=38bdf8" alt="LICENSE · andyravelo4-code/T.Engine" />
+  <img src="https://img.shields.io/github/repo-size/andyravelo4-code/T.Engine?label=SIZE&style=flat-square&labelColor=0b1220&color=38bdf8" alt="SIZE · andyravelo4-code/T.Engine" />
+  <img src="https://img.shields.io/github/contributors/andyravelo4-code/T.Engine?label=CONTRIB&style=flat-square&labelColor=0b1220&color=38bdf8" alt="CONTRIB · andyravelo4-code/T.Engine" />
+</p>
+
 <p><samp>$ open <a href="https://github.com/andyravelo4-code/T.Engine">github.com/andyravelo4-code/T.Engine →</a></samp></p>
 
 </details>
@@ -166,6 +251,16 @@
 [36m│[0m                                                                                                  [36m│[0m
 [36m╰──────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
 ```
+
+<p align="center">
+  <img src="https://img.shields.io/github/stars/andyravelo4-code/T.Engine.c?label=STARS&style=flat-square&labelColor=0b1220&color=a78bfa" alt="STARS · andyravelo4-code/T.Engine.c" />
+  <img src="https://img.shields.io/github/forks/andyravelo4-code/T.Engine.c?label=FORKS&style=flat-square&labelColor=0b1220&color=a78bfa" alt="FORKS · andyravelo4-code/T.Engine.c" />
+  <img src="https://img.shields.io/github/issues/andyravelo4-code/T.Engine.c?label=ISSUES&style=flat-square&labelColor=0b1220&color=a78bfa" alt="ISSUES · andyravelo4-code/T.Engine.c" />
+  <img src="https://img.shields.io/github/last-commit/andyravelo4-code/T.Engine.c?label=LAST%20COMMIT&style=flat-square&labelColor=0b1220&color=a78bfa" alt="LAST COMMIT · andyravelo4-code/T.Engine.c" />
+  <img src="https://img.shields.io/github/commit-activity/y/andyravelo4-code/T.Engine.c?label=COMMITS&style=flat-square&labelColor=0b1220&color=a78bfa" alt="COMMITS · andyravelo4-code/T.Engine.c" />
+  <img src="https://img.shields.io/github/repo-size/andyravelo4-code/T.Engine.c?label=SIZE&style=flat-square&labelColor=0b1220&color=a78bfa" alt="SIZE · andyravelo4-code/T.Engine.c" />
+  <img src="https://img.shields.io/github/contributors/andyravelo4-code/T.Engine.c?label=CONTRIB&style=flat-square&labelColor=0b1220&color=a78bfa" alt="CONTRIB · andyravelo4-code/T.Engine.c" />
+</p>
 
 <p><samp>$ open <a href="https://github.com/andyravelo4-code/T.Engine.c">github.com/andyravelo4-code/T.Engine.c →</a></samp></p>
 
@@ -189,6 +284,16 @@
 [36m╰──────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
 ```
 
+<p align="center">
+  <img src="https://img.shields.io/github/stars/andyravelo4-code/gestion_pharmacie?label=STARS&style=flat-square&labelColor=0b1220&color=34d399" alt="STARS · andyravelo4-code/gestion_pharmacie" />
+  <img src="https://img.shields.io/github/forks/andyravelo4-code/gestion_pharmacie?label=FORKS&style=flat-square&labelColor=0b1220&color=34d399" alt="FORKS · andyravelo4-code/gestion_pharmacie" />
+  <img src="https://img.shields.io/github/issues/andyravelo4-code/gestion_pharmacie?label=ISSUES&style=flat-square&labelColor=0b1220&color=34d399" alt="ISSUES · andyravelo4-code/gestion_pharmacie" />
+  <img src="https://img.shields.io/github/last-commit/andyravelo4-code/gestion_pharmacie?label=LAST%20COMMIT&style=flat-square&labelColor=0b1220&color=34d399" alt="LAST COMMIT · andyravelo4-code/gestion_pharmacie" />
+  <img src="https://img.shields.io/github/commit-activity/y/andyravelo4-code/gestion_pharmacie?label=COMMITS&style=flat-square&labelColor=0b1220&color=34d399" alt="COMMITS · andyravelo4-code/gestion_pharmacie" />
+  <img src="https://img.shields.io/github/languages/top/andyravelo4-code/gestion_pharmacie?label=LANG&style=flat-square&labelColor=0b1220&color=34d399" alt="LANG · andyravelo4-code/gestion_pharmacie" />
+  <img src="https://img.shields.io/github/repo-size/andyravelo4-code/gestion_pharmacie?label=SIZE&style=flat-square&labelColor=0b1220&color=34d399" alt="SIZE · andyravelo4-code/gestion_pharmacie" />
+</p>
+
 <p><samp>$ open <a href="https://github.com/andyravelo4-code/gestion_pharmacie">github.com/andyravelo4-code/gestion_pharmacie →</a></samp></p>
 
 </details>
@@ -210,6 +315,17 @@
 [36m│[0m                                                                                                  [36m│[0m
 [36m╰──────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
 ```
+
+<p align="center">
+  <img src="https://img.shields.io/github/stars/andyravelo4-code/portfolio?label=STARS&style=flat-square&labelColor=0b1220&color=60a5fa" alt="STARS · andyravelo4-code/portfolio" />
+  <img src="https://img.shields.io/github/forks/andyravelo4-code/portfolio?label=FORKS&style=flat-square&labelColor=0b1220&color=60a5fa" alt="FORKS · andyravelo4-code/portfolio" />
+  <img src="https://img.shields.io/github/issues/andyravelo4-code/portfolio?label=ISSUES&style=flat-square&labelColor=0b1220&color=60a5fa" alt="ISSUES · andyravelo4-code/portfolio" />
+  <img src="https://img.shields.io/github/last-commit/andyravelo4-code/portfolio?label=LAST%20COMMIT&style=flat-square&labelColor=0b1220&color=60a5fa" alt="LAST COMMIT · andyravelo4-code/portfolio" />
+  <img src="https://img.shields.io/github/commit-activity/y/andyravelo4-code/portfolio?label=COMMITS&style=flat-square&labelColor=0b1220&color=60a5fa" alt="COMMITS · andyravelo4-code/portfolio" />
+  <img src="https://img.shields.io/github/languages/top/andyravelo4-code/portfolio?label=LANG&style=flat-square&labelColor=0b1220&color=60a5fa" alt="LANG · andyravelo4-code/portfolio" />
+  <img src="https://img.shields.io/github/repo-size/andyravelo4-code/portfolio?label=SIZE&style=flat-square&labelColor=0b1220&color=60a5fa" alt="SIZE · andyravelo4-code/portfolio" />
+  <img src="https://img.shields.io/github/contributors/andyravelo4-code/portfolio?label=CONTRIB&style=flat-square&labelColor=0b1220&color=60a5fa" alt="CONTRIB · andyravelo4-code/portfolio" />
+</p>
 
 <p><samp>$ open <a href="https://github.com/andyravelo4-code/portfolio">github.com/andyravelo4-code/portfolio →</a></samp></p>
 
@@ -391,6 +507,22 @@
 [36m│[0m                                                                                                  [36m│[0m
 [36m╰──────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
 ```
+
+<p align="center">
+  <samp><b>[GITHUB ACTIVITY]</b> $ metrics --user andyravelo4-code --template terminal</samp>
+</p>
+
+<p align="center">
+  <img src="metrics.svg" width="100%" alt="Métriques GitHub TUI d'Andy Lucas — activité récente, dépôts, langages et calendrier de commits" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/followers/andyravelo4-code?label=FOLLOWERS&amp;style=flat-square&amp;labelColor=0b1220&amp;color=38bdf8&amp;logo=github&amp;logoColor=white" alt="Followers GitHub" />
+  <img src="https://img.shields.io/badge/dynamic/json?style=flat-square&amp;label=REPOS%20PUBLICS&amp;query=$.public_repos&amp;url=https%3A%2F%2Fapi.github.com%2Fusers%2Fandyravelo4-code&amp;color=38bdf8&amp;labelColor=0b1220&amp;logo=github&amp;logoColor=white" alt="Dépôts publics GitHub" />
+  <img src="https://komarev.com/ghpvc/?username=andyravelo4-code&amp;label=VISITEURS&amp;color=38bdf8&amp;style=flat-square" alt="Visiteurs du profil" />
+</p>
+
+<p align="center"><samp>metrics.svg régénéré automatiquement par <a href="https://github.com/lowlighter/metrics">lowlighter/metrics</a> · template <code>terminal</code></samp></p>
 
 <p><samp>$ open <a href="https://github.com/andyravelo4-code?tab=repositories">github.com/andyravelo4-code?tab=repositories</a></samp></p>
 

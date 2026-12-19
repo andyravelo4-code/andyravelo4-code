@@ -1,0 +1,92 @@
+name: Metrics TUI
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate terminal metrics
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          user: andyravelo4-code
+          filename: metrics.svg
+          template: terminal
+          base: header, activity, community, repositories
+          config_timezone: Indian/Antananarivo
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
+          plugin_languages: yes
+          plugin_languages_limit: 8
+          plugin_languages_threshold: 0%
+          plugin_languages_details: percentage
+          plugin_followup: yes
+          output_action: commit
+          committer_branch: main
+          committer_message: "chore: update TUI metrics [Skip GitHub Action]"
+          retries: 3
+          retries_delay: 300
+          extras_css: |
+            svg {
+              font-family: "Courier Prime", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+            }
+            .header {
+              background: #161b22 !important;
+              border-bottom: 1px solid #30363d !important;
+              border-radius: 8px 8px 0 0 !important;
+            }
+            .title {
+              color: #56d4dd !important;
+            }
+            .button {
+              background: #30363d !important;
+              color: #8b949e !important;
+              text-shadow: none !important;
+            }
+            .button.exit {
+              background: #f778ba !important;
+              color: #0d1117 !important;
+            }
+            pre {
+              background: #0d1117 !important;
+              color: #c9d1d9 !important;
+              border: 1px solid #30363d !important;
+              border-top: none !important;
+              border-radius: 0 0 8px 8px !important;
+            }
+            .banner, footer {
+              color: #8b949e !important;
+            }
+            .ps1-path {
+              color: #56d4dd !important;
+            }
+            .ps1-location {
+              color: #79c0ff !important;
+            }
+            .diff {
+              color: #d2a8ff !important;
+            }
+            .error {
+              color: #ff7b72 !important;
+            }
+            .isocalendar svg {
+              filter: none !important;
+            }
+            :root {
+              --color-calendar-graph-day-bg: #161b22 !important;
+              --color-calendar-graph-day-border: #30363d !important;
+              --color-calendar-graph-day-L1-bg: #164e63 !important;
+              --color-calendar-graph-day-L2-bg: #0e7490 !important;
+              --color-calendar-graph-day-L3-bg: #56d4dd !important;
+              --color-calendar-graph-day-L4-bg: #d2a8ff !important;
+            }
